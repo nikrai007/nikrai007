@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title description">
+  <title id="title">Nikhil Kumar — AI-assisted engineering</title>
+  <desc id="description">A midnight-blue portfolio banner with cyan and violet traces orbiting a processor.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#070b16"/>
+      <stop offset=".52" stop-color="#0b1124"/>
+      <stop offset="1" stop-color="#160f2d"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#75f2e1"/>
+      <stop offset=".46" stop-color="#7db7ff"/>
+      <stop offset="1" stop-color="#c5a0ff"/>
+    </linearGradient>
+    <linearGradient id="frame" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#448c91"/>
+      <stop offset=".44" stop-color="#273752"/>
+      <stop offset="1" stop-color="#7053a7"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#7544d7" stop-opacity=".42"/>
+      <stop offset=".56" stop-color="#343aa9" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#282172" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="focus">
+      <stop stop-color="#80f2e1" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#68aefa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 H 0 V 24" fill="none" stroke="#8badff" stroke-opacity=".11"/>
+      <circle cx="0" cy="0" r="1.15" fill="#a8b4ff" fill-opacity=".28"/>
+    </pattern>
+    <linearGradient id="grid-fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".38" stop-color="white" stop-opacity=".1"/>
+      <stop offset=".76" stop-color="white" stop-opacity=".83"/>
+      <stop offset="1" stop-color="white" stop-opacity=".53"/>
+    </linearGradient>
+    <mask id="grid-mask"><rect width="1200" height="390" fill="url(#grid-fade)"/></mask>
+    <clipPath id="bounds"><rect x="1" y="1" width="1198" height="388" rx="23"/></clipPath>
+    <style>
+      .trace { stroke-dasharray: 12 860; stroke-dashoffset: 0; opacity: 0; }
+      @keyframes signal {
+        12%, 80% { opacity: .88; }
+        to { stroke-dashoffset: -665; opacity: 0; }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .trace { animation: signal 3.8s ease-out .25s 1 both; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1200" height="390" fill="url(#background)"/>
+    <ellipse cx="936" cy="199" rx="335" ry="288" fill="url(#aura)"/>
+    <ellipse cx="80" cy="66" rx="357" ry="162" fill="url(#focus)"/>
+    <rect width="1200" height="390" fill="url(#grid)" mask="url(#grid-mask)"/>
+    <path d="M0 344 H575 L618 387 H1200 M0 355 H565 L597 387" fill="none" stroke="#52798d" stroke-opacity=".22"/>
+    <path d="M48 0 V36 L26 58 V127 M1152 390 V354 L1174 332 V264" fill="none" stroke="#6cc9d4" stroke-opacity=".55"/>
+    <path d="M64 86 H139 M1061 305 H1136" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/>
+
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M743 94 H800 L838 132 M1082 103 H1035 L1001 137 M717 263 H790 L827 226 M1109 279 H1039 L1008 248 M763 328 H812 L853 287 M1088 58 H1040 L1004 94" stroke="#849bf5" stroke-opacity=".4" stroke-width="1.5"/>
+      <path d="M732 139 H772 L799 166 M1071 156 H1111 L1140 127 H1187 M693 300 H747 L781 266 M1045 219 H1113 L1149 255 H1190" stroke="#735bd1" stroke-opacity=".38"/>
+      <circle cx="922" cy="198" r="117" stroke="#838fe9" stroke-opacity=".32" stroke-dasharray="3 8"/>
+      <circle cx="922" cy="198" r="144" stroke="#8f91f9" stroke-opacity=".23"/>
+      <ellipse cx="922" cy="198" rx="169" ry="76" transform="rotate(-31 922 198)" stroke="url(#accent)" stroke-opacity=".64" stroke-width="1.5"/>
+      <ellipse cx="922" cy="198" rx="169" ry="76" transform="rotate(31 922 198)" stroke="url(#accent)" stroke-opacity=".37" stroke-width="1.5"/>
+      <ellipse class="trace" cx="922" cy="198" rx="169" ry="76" transform="rotate(-31 922 198)" stroke="#c9fff5" stroke-width="3"/>
+      <path d="M922 98 L1008 148 L1008 248 L922 298 L836 248 L836 148 Z" fill="#252342" fill-opacity=".51" stroke="#9aabf7" stroke-opacity=".46"/>
+      <path d="M922 119 L990 158 L990 238 L922 277 L854 238 L854 158 Z" fill="#0d172c" stroke="url(#accent)" stroke-opacity=".82" stroke-width="1.6"/>
+      <path d="M922 139 L973 169 L973 227 L922 257 L871 227 L871 169 Z" stroke="#7598e3" stroke-opacity=".38"/>
+      <path d="M892 183 H906 L922 167 L938 183 H952 M892 213 H907 L922 229 L938 213 H952 M906 198 H938" stroke="url(#accent)" stroke-width="2" stroke-opacity=".91"/>
+      <circle cx="922" cy="198" r="5" fill="#d9fcff" stroke="#8af3eb" stroke-width="2"/>
+    </g>
+    <g fill="#83f6e2">
+      <circle cx="742" cy="94" r="3.2"/><circle cx="717" cy="263" r="3.2"/>
+      <circle cx="792" cy="278" r="4.8"/><circle cx="892" cy="183" r="2.5"/><circle cx="892" cy="213" r="2.5"/>
+    </g>
+    <g fill="#c1a7ff">
+      <circle cx="1082" cy="103" r="3.2"/><circle cx="1109" cy="279" r="3.2"/>
+      <circle cx="1046" cy="111" r="4.4"/><circle cx="952" cy="183" r="2.5"/><circle cx="952" cy="213" r="2.5"/>
+    </g>
+
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+      <text x="64" y="128" fill="#9ff5e8" font-size="24" font-weight="700" letter-spacing="3">AI-ASSISTED ENGINEERING</text>
+      <text x="65" y="283" fill="#c2cce9" font-size="23">AGENTS / BANKING CRM / DATA SYSTEMS</text>
+    </g>
+    <text x="60" y="224" fill="#f4f7ff" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="87" font-weight="760" letter-spacing="-4">Nikhil <tspan fill="url(#accent)">Kumar</tspan></text>
+  </g>
+  <rect x="1" y="1" width="1198" height="388" rx="23" fill="none" stroke="url(#frame)" stroke-width="2"/>
+</svg>
